@@ -22,16 +22,16 @@ I am a cybersecurity student with a strong passion for building practical, real-
 
 | # | Project | Description | Key Concepts |
 |---|---------|-------------|--------------|
-| 01 | 🔍 [Network Port Scanner](https://github.com/Don-cybertech) | Multi-threaded TCP/UDP port scanner with banner grabbing | Socket programming, threading |
-| 02 | 🚨 [Intrusion Detection System](https://github.com/Don-cybertech) | Real-time network IDS with signature-based detection | Packet sniffing, pattern matching |
-| 03 | 🌐 [Web Vulnerability Scanner](https://github.com/Don-cybertech) | Detects SQLi, XSS, LFI, open redirects in web apps | HTTP requests, regex, OWASP Top 10 |
-| 04 | 🧬 [AI Phishing Detector](https://github.com/Don-cybertech) | ML-powered phishing URL and email classifier | Machine learning, NLP, feature extraction |
-| 05 | 🍯 [Multi-Service Honeypot](https://github.com/Don-cybertech) | SSH, FTP, HTTP, Telnet honeypot with attack logging | Socket servers, threading, deception tech |
-| 06 | 📊 [SIEM Lite Engine](https://github.com/Don-cybertech) | Lightweight SIEM with log correlation and alerting | Event correlation, log parsing, alerting |
-| 07 | 🔬 [Digital Forensics Toolkit](https://github.com/Don-cybertech) | File hashing, metadata extraction, timeline analysis | Hash algorithms, file forensics |
-| 08 | 📝 [Vulnerability Report Generator](https://github.com/Don-cybertech) | Auto-generates professional pentest HTML reports | Report automation, HTML generation |
+| 01 | 🔍 [Network Port Scanner](https://github.com/Don-cybertech/Network_Port_Scanner) | Multi-threaded TCP/UDP port scanner with banner grabbing | Socket programming, threading |
+| 02 | 🚨 [Intrusion Detection System](https://github.com/Don-cybertech/intrusion_detection_system) | Real-time network IDS with signature-based detection | Packet sniffing, pattern matching |
+| 03 | 🌐 [Web Vulnerability Scanner](https://github.com/Don-cybertech/web_vulnerability_scanner) | Detects SQLi, XSS, LFI, open redirects in web apps | HTTP requests, regex, OWASP Top 10 |
+| 04 | 🧬 [AI Phishing Detector](https://github.com/Don-cybertech/ai_phishing_detector) | ML-powered phishing URL and email classifier | Machine learning, NLP, feature extraction |
+| 05 | 🍯 [Multi-Service Honeypot](https://github.com/Don-cybertech/honeypot) | SSH, FTP, HTTP, Telnet honeypot with attack logging | Socket servers, threading, deception tech |
+| 06 | 📊 [SIEM Lite Engine](https://github.com/Don-cybertech/siem_lite) | Lightweight SIEM with log correlation and alerting | Event correlation, log parsing, alerting |
+| 07 | 🔬 [Digital Forensics Toolkit](https://github.com/Don-cybertech/digital_forensic_toolkit) | File hashing, metadata extraction, timeline analysis | Hash algorithms, file forensics |
+| 08 | 📝 [Vulnerability Report Generator](https://github.com/Don-cybertech/vulnerability_report) | Auto-generates professional pentest HTML reports | Report automation, HTML generation |
 | 09 | 🔒 [Encrypted Chat Application](https://github.com/Don-cybertech) | End-to-end encrypted chat using Fernet/AES + PBKDF2 | Cryptography, key derivation, sockets |
-| 10 | ☣️ [Ethical Ransomware Simulator](https://github.com/Don-cybertech) | Safe ransomware simulation for awareness training | Encryption, file handling, ethics |
+| 10 | ☣️ [Ethical Ransomware Simulator](https://github.com/Don-cybertech/ethical_ransomware_simulator) | Safe ransomware simulation for awareness training | Encryption, file handling, ethics |
 | 11 | 📄 [Multi-Format Log Analyzer](https://github.com/Don-cybertech/multi-format-log-analyzer) | Parses Apache, Syslog, Windows Event & JSON logs for threats | Regex, anomaly detection, GeoIP |
 
 ---
