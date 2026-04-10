@@ -76,8 +76,12 @@ I am actively seeking cybersecurity internships and entry-level roles. If you ar
     <img src="https://img.shields.io/badge/GitHub-Don--cybertech-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 </p>
+<p align="left">
+  <a href="https://www.linkedin.com/in/egwu-donatus-achema-8a9251378/>
+  <img src="https://img.shields.io/badge/www.linkedin.com/in/egwu-donatus-achema-8a9251378/?style=for=the=badge&logo=linkedin&logoColor=white" />
+  </a>
+</p> 
 
----
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Don-cybertech&color=00b4d8&style=for-the-badge" alt="Profile Views" />
