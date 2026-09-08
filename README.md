@@ -33,7 +33,8 @@ I am a cybersecurity student with a strong passion for building practical, real-
 | 09 | 🔒 [Encrypted Chat Application](https://github.com/Don-cybertech) | End-to-end encrypted chat using Fernet/AES + PBKDF2 | Cryptography, key derivation, sockets |
 | 10 | ☣️ [Ethical Ransomware Simulator](https://github.com/Don-cybertech/ethical_ransomware_simulator) | Safe ransomware simulation for awareness training | Encryption, file handling, ethics |
 | 11 | 📄 [Multi-Format Log Analyzer](https://github.com/Don-cybertech/multi-format-log-analyzer) | Parses Apache, Syslog, Windows Event & JSON logs for threats | Regex, anomaly detection, GeoIP |
-| 12 |    [Static Malware Analyzer](https://github.com/Don-cybertech/static-malware-analyzer)
+| 12 |    [Static Malware Analyzer](https://github.com/Don-cybertech/static-malware-analyzer) |PE parsing, entropy, YARA rules, string extraction & dark HTML reports |
+| 13 |    [Packet Sniffer](https://github.com/Don-cybertech/Packet-Sniffer) |Detects suspicious ports, cleartext creds, ICMP floods |
 
 ---
 
